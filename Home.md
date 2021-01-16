@@ -1,24 +1,24 @@
-## Welcome to the Magento 2 repository!
+## Welcome to the  repository!
 
-###  WHAT IS MAGENTO
-[Magento](https://magento.com/) is an open source, enterprise-class eCommerce platform with 100,000+ merchants using it worldwide. More than a 1,000 Magento stores come online every day! These merchants depend heavily on the ecosystem of third-party developers, such as you, to build Magento implementations, customizations, and extensions. The successful developers in Magento's vibrant ecosystem have a strong knowledge of the Magento platform as well as eCommerce. Check out [Magento](https://magento.com/) to learn more about the platform.
+###  WHAT IS AN EVENT PORTAL
+The event portal is a platform for electronic search for events of various genres, which is already used by hundreds of thousands of users to organize their own time. Every day we add hundreds and thousands of new events around the world. Successful tourists have long known about our Event Portal and every self-respecting traveler uses it. Check out our website to find out more.
 
-### WHAT IS MAGENTO 2
-Magento 2 is an open source eCommerce R&D project facilitating the improvement of Magento Core products. With the new and improved features in Magento 2, developers will be able to offer more functionality to merchants and continue to grow with the platform.
+### WHAT IS AN EVENT PORTAL
+Magento 2 is not only an opportunity to organize your time, but also to actively participate in organizing events, share impressions and help in analyzing the system
 
-### WHY CONTRIBUTE
-By contributing to the Magento 2 open source project, you will:
+### WHY INSERT
+By participating in the Event Portal project, you:
 
-* define the future of what the new and improved platform looks like
-* boost your existing skills and build new ones in the rapidly evolving eCommerce space
-* be ready with strong knowledge of the platform when it comes out
-* differentiate yourself as a developer with deep platform expertise
+* determine the future of what the new and improved platform will look like
+* improve your existing organizational skills and prioritize new ones
+* get a bunch of good emotions and unforgettable impressions
+* stand out as a visitor and organizer
 
 ### GET STARTED
-We welcome your contributions and your feedback to this project is very valuable to us. We're rejoiced to have you join the Magento ecosystem and look forward to you contributions!
+We welcome your input and your feedback on this project is very valuable to us. We are glad that you have joined the Event Portal system, and we look forward to your contributions!
 
 ### USEFUL LINKS
-* [Contributor's Guide](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html)
-* [Magento 2 Product Documentation](https://devdocs.magento.com/)
-* [Magento 2 Technical Guidelines](https://devdocs.magento.com/)
-* [Backward Compatibility Development Guide](https://devdocs.magento.com/contributor-guide/backward-compatible-development/)
+* Author's Guide
+* Product Documentation Event Portal
+* Technical Recommendations Event Portal
+* Backward Compatibility Development Guide
